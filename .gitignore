@@ -7,3 +7,4 @@ admin_passordfil.txt
 *.key
 .env
 .DS_Store
+chat_relay_legacy.json
